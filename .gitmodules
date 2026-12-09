@@ -1,0 +1,3 @@
+[submodule "major_assignment/ledgerlite"]
+	path = major_assignment/ledgerlite
+	url = https://github.com/lczhuigz/ledgerlite.git
