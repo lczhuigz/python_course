@@ -1,6 +1,8 @@
-import sys, re
-from collections import Counter
-
-text = sys.stdin.readline().lower()
-words = [w for w in re.findall(r'[A-Za-z]+', text) if len(w) > 1]
-print(max(Counter(words).values()) if words else 0)
+words = input().split()
+count = {}
+for w in words:
+    count[w] = count.get(w, 0) + 1
+if count:
+    print(max(count.values()))
+else:
+    print(0)
